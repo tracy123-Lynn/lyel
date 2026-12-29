@@ -1,0 +1,19 @@
+{
+  "name": "Lyel - Shop the World",
+  "short_name": "Lyel",
+  "description": "Shop fashion, beauty, electronics, food and more.",
+  "start_url": "/lyel/",
+  "scope": "/lyel/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#e83e8c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+} 

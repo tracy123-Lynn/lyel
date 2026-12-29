@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lyel | Shop the World</title>
-
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#e83e8c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lyel">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;color:#333;background:#fff}
@@ -548,5 +551,12 @@ renderProducts();
 updateCart();
 
 </script>
-</body>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/lyel/sw.js")
+      .catch(error => console.error("App setup failed:", error));
+  });
+}
+</script></body>
 </html>
